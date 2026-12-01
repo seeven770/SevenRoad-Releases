@@ -1,5 +1,11 @@
 # SEVEN ROAD - Releases
 
+## v0.2.0
+
+- L’assise sur la Drago suit désormais la selle. Les jambes reprennent l’animation montée d’origine.
+- Les pins verts des plaines, les pins morts des ruines et les bouleaux du village des Golems peuvent être coupés. Le nom de la ressource et le métier requis s’affichent au survol.
+- Les missions de la Maison des Aventuriers tiennent mieux compte du niveau des monstres. Une mission quotidienne de récolte de bois de pin rejoint le tableau.
+
 ## v0.1.99
 
 - Le bassin du cavalier reste centré sur la selle de la Drago blanche pendant les animations.
